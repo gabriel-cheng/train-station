@@ -47,7 +47,7 @@
 
 • POST/PUT body request example:
 {
-	"rider_id": "drink_code",
+	"rider_id": 1,
 	"origin_station_id": 1,
 	"destination_station_id": 2,
 	"trip_date": "2026-07-12"
